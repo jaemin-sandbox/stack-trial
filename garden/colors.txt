@@ -1,5 +1,5 @@
 red
-orange
+amber
 yellow
 green
 blue
