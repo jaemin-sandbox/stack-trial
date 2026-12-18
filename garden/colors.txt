@@ -5,7 +5,7 @@ lime
 blue
 cyan
 violet
-ivory
+cream
 charcoal
 silver
 coral
