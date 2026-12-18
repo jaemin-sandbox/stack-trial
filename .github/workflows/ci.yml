@@ -1,0 +1,5 @@
+name: CI
+on: [pull_request, merge_group]
+jobs:
+  check-1: { name: check-1, runs-on: ubuntu-latest, steps: [{ run: sleep 5 }] }
+  check-2: { name: check-2, runs-on: ubuntu-latest, steps: [{ run: sleep 5 }] }
