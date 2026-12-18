@@ -1,5 +1,5 @@
 mercury
-venus
+aphrodite
 terra
 mars
 zeus
