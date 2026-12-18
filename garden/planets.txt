@@ -1,5 +1,5 @@
 apollo
-aphrodite
+athena
 terra
 ares
 zeus
