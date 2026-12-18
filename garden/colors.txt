@@ -10,3 +10,4 @@ charcoal
 silver
 coral
 khaki
+pearl
