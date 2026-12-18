@@ -1,6 +1,6 @@
 red
 rose
-yellow
+gold
 lime
 blue
 cyan
