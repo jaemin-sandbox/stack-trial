@@ -6,7 +6,7 @@ blue
 teal
 violet
 ivory
-black
+charcoal
 gray
 pink
 brown
