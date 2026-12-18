@@ -5,7 +5,7 @@ lime
 blue
 teal
 violet
-white
+ivory
 black
 gray
 pink
