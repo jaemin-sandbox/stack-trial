@@ -1,7 +1,7 @@
 amber
 rose
-gold
-lime
+indigo
+olive
 blue
 cyan
 violet
