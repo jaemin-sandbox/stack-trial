@@ -1,4 +1,4 @@
-hermes
+apollo
 aphrodite
 terra
 ares
