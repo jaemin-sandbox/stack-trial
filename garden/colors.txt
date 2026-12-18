@@ -6,7 +6,7 @@ azure
 teal
 violet
 ivory
-charcoal
+bronze
 maroon
 coral
 navy
