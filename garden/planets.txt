@@ -4,5 +4,5 @@ terra
 mars
 zeus
 saturn
-ouranos
+sky
 poseidon
