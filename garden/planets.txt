@@ -1,4 +1,4 @@
-mercury
+hermes
 aphrodite
 terra
 mars
