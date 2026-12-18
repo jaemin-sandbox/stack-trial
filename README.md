@@ -1,2 +1,3 @@
 # stack-trial
-Scratch repository for trying GitHub features
+
+A scratch repository for trying GitHub features.
