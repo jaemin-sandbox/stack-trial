@@ -3,7 +3,7 @@ rose
 yellow
 lime
 blue
-teal
+cyan
 violet
 ivory
 charcoal
