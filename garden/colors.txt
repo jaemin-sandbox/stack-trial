@@ -1,5 +1,5 @@
 amber
-rose
+plum
 indigo
 olive
 blue
@@ -9,5 +9,5 @@ ivory
 charcoal
 maroon
 coral
-khaki
+navy
 pearl
