@@ -1,6 +1,6 @@
 apollo
 athena
-terra
+hera
 ares
 zeus
 saturn
