@@ -1,7 +1,7 @@
 apollo
 athena
 hera
-ares
+hades
 zeus
 saturn
 sky
