@@ -2,7 +2,7 @@ amber
 plum
 indigo
 olive
-blue
+azure
 teal
 violet
 ivory
