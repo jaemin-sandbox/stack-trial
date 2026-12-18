@@ -3,7 +3,7 @@ amber
 yellow
 lime
 blue
-indigo
+navy
 violet
 white
 black
