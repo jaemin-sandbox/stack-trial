@@ -7,7 +7,7 @@ cyan
 violet
 cream
 charcoal
-silver
+maroon
 coral
 khaki
 pearl
