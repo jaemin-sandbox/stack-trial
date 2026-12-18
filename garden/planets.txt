@@ -2,7 +2,7 @@ apollo
 athena
 hera
 hades
-zeus
+hermes
 saturn
 sky
 poseidon
