@@ -7,6 +7,6 @@ teal
 violet
 ivory
 charcoal
-gray
+silver
 pink
 brown
