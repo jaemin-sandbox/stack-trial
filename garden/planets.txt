@@ -1,4 +1,4 @@
-mercury
+hermes
 venus
 terra
 mars
