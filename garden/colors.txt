@@ -1,7 +1,7 @@
 red
 amber
 yellow
-green
+lime
 blue
 indigo
 violet
