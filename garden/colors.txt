@@ -3,7 +3,7 @@ rose
 indigo
 olive
 blue
-cyan
+teal
 violet
 cream
 charcoal
