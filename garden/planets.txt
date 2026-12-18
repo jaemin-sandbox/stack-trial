@@ -1,6 +1,6 @@
 mercury
 venus
-earth
+terra
 mars
 jupiter
 saturn
