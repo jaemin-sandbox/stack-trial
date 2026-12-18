@@ -5,8 +5,8 @@ lime
 blue
 teal
 violet
-white
-black
+ivory
+charcoal
 gray
 pink
 brown
