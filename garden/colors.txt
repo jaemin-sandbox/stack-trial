@@ -1,6 +1,6 @@
 amber
 rose
-gold
+indigo
 lime
 blue
 cyan
